@@ -1,5 +1,7 @@
 # ![Logo](https://raw.githubusercontent.com/SmylerMC/terramap/master/images/terramap_logo-x64.png) Terramap wiki
 * [Home](https://github.com/SmylerMC/terramap/wiki)
+* [Server configuration](https://github.com/SmylerMC/terramap/wiki/Server-configuration)
+* [Permissions](https://github.com/SmylerMC/terramap/wiki/Permissions)
 * [Custom map styles](https://github.com/SmylerMC/terramap/wiki/Custom-map-styles)
   * [The basis](https://github.com/SmylerMC/terramap/wiki/Custom-map-styles#the-basis)
   * [Legal Disclaimer](https://github.com/SmylerMC/terramap/wiki/Custom-map-styles#legal-disclaimer)
