@@ -1,0 +1,1 @@
+Useful links: [Github](https://github.com/SmylerMC/terramap)    [Curse Forge](https://www.curseforge.com/minecraft/mc-mods/terramap)    [Discord](https://discord.gg/EpJxefA)    [Trello](https://trello.com/b/pXex8eui)
