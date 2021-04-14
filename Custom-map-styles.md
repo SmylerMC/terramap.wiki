@@ -79,12 +79,14 @@ Let's go over each entry:
 # Client specifics
 ## The map style config page
 The map style config page can be accessed by opening the full screen map and clicking on the ![wrench](https://raw.githubusercontent.com/SmylerMC/terramap/master/images/wrench.png) button, then going to page 2:
+
 ![Mapstyle page](https://raw.githubusercontent.com/SmylerMC/terramap/master/images/mapstylemenu.png)
 
 It gives you a summary of the currently loaded map styles, as well as the option to enable or disable debug map styles and reload the map styles loaded from your user config file. The "base" category corresponds to map styles loaded from the mod jar file and from terramap.thesmyler.fr, and the "Effective styles" category summarizes the loaded styles that will appear in the map style list.
 
 ## The debug overlay
 You can also use the debug overlay to get more information about the currently in-use map style. Press P to toggle the debug overlay:
+
 ![debug overlay](https://raw.githubusercontent.com/SmylerMC/terramap/master/images/debugmenu.png)
 
 There are useful information:
