@@ -1,0 +1,11 @@
+# ![Logo](https://raw.githubusercontent.com/SmylerMC/terramap/master/images/terramap_logo-x64.png) Terramap wiki
+* [Home](https://github.com/SmylerMC/terramap/wiki)
+* [Custom map styles](https://github.com/SmylerMC/terramap/wiki/Custom-map-styles)
+  * [The basis](https://github.com/SmylerMC/terramap/wiki/Custom-map-styles#the-basis)
+  * [Legal Disclaimer](https://github.com/SmylerMC/terramap/wiki/Custom-map-styles#legal-disclaimer)
+  * [Map files](https://github.com/SmylerMC/terramap/wiki/Custom-map-styles#map-files)
+  * [Client Specifics](https://github.com/SmylerMC/terramap/wiki/Custom-map-styles#client-specifics)
+    * [The map style config page](https://github.com/SmylerMC/terramap/wiki/Custom-map-styles#the-map-style-config-page)
+    * [The Debug overlay](https://github.com/SmylerMC/terramap/wiki/Custom-map-styles#the-debug-overlay)
+  * [Server specifics](https://github.com/SmylerMC/terramap/wiki/Custom-map-styles#server-specifics)
+  * [Proxy specifics](https://github.com/SmylerMC/terramap/wiki/Custom-map-styles#proxy-specifics)
