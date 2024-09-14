@@ -7,7 +7,7 @@ For example, the URL `https://tile.openstreetmap.org/0/0/0.png` points the most 
 
 Terramap knows where to find those tile servers by looking up in a few places:
 1. The mod file itself.
-2. The main map file hosted at https://terramap.thesmyler.fr/mapstyles.json , which it downloads when the game starts.
+2. The main map file hosted at https://terramap.smyler.net/mapstyles.json , which it downloads when the game starts.
 3. **The Sledgehammer proxy's map file**, which the BungeeCord proxy plugin sends on to Terramap clients when they join a Bungee network.
 4. **The server's map file**, which the server side Forge mod sends to Terramap clients when they join a world.
 5. **The user's map file**, which is loaded when the game starts or when the user reloads it.
