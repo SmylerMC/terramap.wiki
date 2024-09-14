@@ -17,7 +17,7 @@ Places last in that list have a higher priority, meaning that if they define a m
 Depending on your setup, you want to use option 3, 4 or 5.
 
 # Legal disclaimer
-While Terramap can technically work with any web service that follow the Web-Mercator standard, most of those services do not allow their use in projects like Terramap. **YOU ARE SOLELY TO FOLLOW THE TERMS OF SERVICES OF TILE SERVERS YOU CONFIGURE FOR TERRAMAP**. This usually include, but isn't limited to displaying a copyright notice.
+While Terramap can technically work with any web service that follow the Web-Mercator standard, most of those services do not allow their use in projects like Terramap. **YOU ARE SOLELY RESPONSIBLE FOR FOLLOWING THE TERMS OF SERVICES OF TILE SERVERS YOU CONFIGURE FOR TERRAMAP**. This usually include, but isn't limited to displaying a copyright notice.
 
 # Map files
 Regardless of the option you choose, the map file uses the same format, so this section is common to both server side and client side setup.
